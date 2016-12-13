@@ -1,7 +1,7 @@
 Welcome to the hp-redux wiki!
 
 ### Reducers:
-* [Game](google.com)
+* [Game](https://github.com/Bebersohl/hp-redux/wiki/Game)
 * Player
 * Deck Card
 * Hero
