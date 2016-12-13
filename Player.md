@@ -1,6 +1,7 @@
 ## Player Object
 ```javascript
 {
+    "player_id": Integer,
     "hero": Hero,
     "deck": [DeckCard, DeckCard, ...],
     "hand": [card_name, card_name, ...],
