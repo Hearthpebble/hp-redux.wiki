@@ -1,7 +1,7 @@
 Welcome to the hp-redux wiki!
 
 ### Reducers:
-* Game
+* [Game](google.com)
 * Player
 * Deck Card
 * Hero
