@@ -1,7 +1,7 @@
 ## State
 ```javascript
 "byId":{
-    heroId:{
+    "heroId":{
        "character": "Mage" | "Paladin" | "Druid" | ... ,
        "weapon": weaponId,
        "health": Integer,
@@ -14,7 +14,7 @@
        "effects": [effectId, effectId, ...]
        "auras": [auraId, auraId, ...]
      },
-     heroId:{
+     "heroId":{
         "character": "Mage" | "Paladin" | "Druid" | ... ,
         "weapon": weaponId,
         "health": Integer,
