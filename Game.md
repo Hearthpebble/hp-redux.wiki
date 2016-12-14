@@ -1,13 +1,10 @@
 ## State
 ```javascript
 {
-    "byId":{
-        "id": gameId,
-        "players": [playerId, playerId],
-        "activePlayer": Integer,
-        "currentSequenceId": Integer
-    },
-    "allIds": [gameId, gameId, ...]
+    "id": gameId,
+    "players": [playerId, playerId],
+    "activePlayer": Integer,
+    "currentSequenceId": Integer
 }
 ```
 
