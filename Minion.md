@@ -1,4 +1,4 @@
-## Minion Object
+## State
 
 ```javascript
 {
