@@ -31,17 +31,17 @@
     }
 }
 ```
-* `deck` contains a list of DeckCard objects
+`deck` contains a list of DeckCard objects
 
-* `graveyard` should contain a list of cards which  but have been played or discarded.
+`graveyard` should contain a list of cards which  but have been played or discarded.
 
-* `effects` should contain a list of Effects active on this player.
+`effects` should contain a list of Effects active on this player.
 
-* `auras` should contain a list of Auras currently affecting this player.
+`auras` should contain a list of Auras currently affecting this player.
 
-* `mana` and `maxMana` specify how much mana the player has this moment, and what their maxmimum mana are, respectively.
+`mana` and `maxMana` specify how much mana the player has this moment, and what their maxmimum mana are, respectively.
 
-* `name` is the name of this player.
+`name` is the name of this player.
 
 #### Initial
 ```javascript
