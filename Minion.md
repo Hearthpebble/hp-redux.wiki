@@ -40,7 +40,7 @@
 
 Most properties are fairly self explanatory, and `frozenFor`, `windfuryUsed` and `alreadyAttacked` work similarly to how they work for `Hero`.
 
-`sequenceId` is an integer that indicates when this minion was created, for the purpose of executing deathrattles.  See the discussion in the `Game` object.
+`sequenceId` is an integer that indicates when this minion was created, for the purpose of executing deathrattles.
 
 `position` is a zero based index of where the minion is on the board.
 
