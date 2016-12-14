@@ -14,5 +14,8 @@
      "auras": [auraId, auraId, ...]
 }
 ```
-
+#### Initial
+```javascript
+{}
+```
 ## Actions
