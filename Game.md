@@ -1,4 +1,4 @@
-## Game Object
+## State
 ```javascript
 {
     "players": [Player, Player]
