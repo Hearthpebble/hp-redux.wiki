@@ -21,5 +21,4 @@
 }
 ```
 ## Actions
-* `ADD_GAME`
 * `ADD_PLAYER`
