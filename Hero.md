@@ -2,16 +2,16 @@
 ```javascript
 {
      "character": "Mage" | "Paladin" | "Druid" | ... ,
-     "weapon": Weapon,
+     "weapon": weaponId,
      "health": Integer,
      "armor": Integer,
      "attack": Integer,
      "immune": Boolean,
-     "frozen_for": Integer,
-     "used_windfury": Boolean,
-     "already_attacked": Boolean,
-     "effects": [Effect, Effect, ...]
-     "auras": [Aura, Aura, ...]
+     "frozenFor": Integer,
+     "usedWindfury": Boolean,
+     "alreadyAttacked": Boolean,
+     "effects": [effectId, effectId, ...]
+     "auras": [auraId, auraId, ...]
 }
 ```
 
