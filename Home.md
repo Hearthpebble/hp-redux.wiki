@@ -2,7 +2,7 @@ Welcome to the hp-redux wiki!
 
 ### Roadmap
 1. Setup redux sever-side to handle all game related state.
-2. Add react client side application to display state and handle user input.
+2. Add react client-side application to display state and handle user input.
 3. Add multiplayer with socket.io.
 4. Allow multiple simultaneous games.
 
