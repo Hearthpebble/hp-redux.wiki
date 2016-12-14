@@ -15,9 +15,9 @@
 #### Initial
 ```javascript
 {
-    "players": [Player, Player]
-    "activePlayer": Integer
-    "currentSequenceId": Integer
+    "players": []
+    "activePlayer": 0
+    "currentSequenceId": 0
 }
 ```
 ## Actions
