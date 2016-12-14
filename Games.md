@@ -19,9 +19,8 @@
 #### Initial
 ```javascript
 {
-    "players": []
-    "activePlayer": 0
-    "currentSequenceId": 0
+    "byId":{},
+    "allIds": []
 }
 ```
 ## Actions
