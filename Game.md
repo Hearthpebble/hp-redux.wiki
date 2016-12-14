@@ -21,3 +21,4 @@
 }
 ```
 ## Actions
+* ADD_PLAYER
