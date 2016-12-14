@@ -19,7 +19,7 @@
         "auras": [auraId, auraId, ...]
     },
     "minionId":{
-        "id": minionId
+        "id": minionId,
         "name": String,
         "sequenceId": Integer,
         "position": Integer,
