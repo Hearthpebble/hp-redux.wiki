@@ -7,7 +7,7 @@
 }
 ```
 
-### Default
+#### Default
 ```javascript
 {
     "players": [Player, Player]
