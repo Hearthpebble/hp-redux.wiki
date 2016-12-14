@@ -2,7 +2,7 @@
 ```javascript
 "byId":{
     "playerId":{
-        "playerId": Integer,
+        "id": playerId,
         "hero": heroId,
         "deck": [deckCardId, deckCardId, ...],
         "hand": [cardId, cardId, ...],
@@ -16,7 +16,7 @@
         "name": String
     },
     "playerId":{
-        "playerId": Integer,
+        "id": playerId,
         "hero": heroId,
         "deck": [deckCardId, deckCardId, ...],
         "hand": [cardId, cardId, ...],
