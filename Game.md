@@ -1,7 +1,7 @@
 ## State
 ```javascript
 {
-    "players": [PlayerId, PlayerId]
+    "players": [playerId, playerId]
     "activePlayer": Integer
     "currentSequenceId": Integer
 }
