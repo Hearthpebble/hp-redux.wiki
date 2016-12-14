@@ -38,7 +38,7 @@
 }
 ```
 
-Most properties are fairly self explanatory, and `frozen_for`, `windfury_used` and `already_attacked` work similarly to how they work for `Hero`.
+Most properties are fairly self explanatory, and `frozenFor`, `windfuryUsed` and `alreadyAttacked` work similarly to how they work for `Hero`.
 
 `sequence_id` is an integer that indicates when this minion was created, for the purpose of executing deathrattles.  See the discussion in the `Game` object.
 
