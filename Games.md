@@ -7,7 +7,7 @@
         "activePlayer": Integer,
         "currentSequenceId": Integer
     },
-    "allIds":[gameId, gameId, ...]
+    "allIds": [gameId, gameId, ...]
 }
 ```
 
