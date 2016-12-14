@@ -1,4 +1,4 @@
-## Hero Object
+## State
 ```javascript
 {
      "character": "Mage" | "Paladin" | "Druid" | ... ,
