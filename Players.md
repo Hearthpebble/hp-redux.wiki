@@ -1,7 +1,7 @@
 ## State
 ```javascript
 "byId":{
-    1:{
+    "playerId":{
         "playerId": Integer,
         "hero": heroId,
         "deck": [deckCardId, deckCardId, ...],
@@ -15,7 +15,7 @@
         "maxMana": Integer,
         "name": String
     },
-    2:{
+    "playerId":{
         "playerId": Integer,
         "hero": heroId,
         "deck": [deckCardId, deckCardId, ...],
