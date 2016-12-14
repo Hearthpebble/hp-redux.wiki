@@ -1,4 +1,4 @@
-## Player Object
+## State
 ```javascript
 {
     "player_id": Integer,
