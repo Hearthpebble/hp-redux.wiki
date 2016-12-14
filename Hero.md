@@ -2,7 +2,7 @@
 ```javascript
 "byId":{
     "heroId":{
-       "id": heroId
+       "id": heroId,
        "character": "Mage" | "Paladin" | "Druid" | ... ,
        "weapon": weaponId,
        "health": Integer,
@@ -16,7 +16,7 @@
        "auras": [auraId, auraId, ...]
      },
      "heroId":{
-        "id": heroId
+        "id": heroId,
         "character": "Mage" | "Paladin" | "Druid" | ... ,
         "weapon": weaponId,
         "health": Integer,
