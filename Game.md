@@ -1,7 +1,6 @@
 ## State
 ```javascript
 {
-    "id": gameId,
     "players": [playerId, playerId],
     "activePlayer": Integer,
     "currentSequenceId": Integer
@@ -16,8 +15,9 @@
 #### Initial
 ```javascript
 {
-    "byId":{},
-    "allIds": []
+    "players": [],
+    "activePlayer": 0,
+    "currentSequenceId": 0
 }
 ```
 ## Actions
