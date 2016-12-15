@@ -13,3 +13,35 @@ Welcome to the hp-redux wiki!
 * [Heros](https://github.com/Bebersohl/hp-redux/wiki/Heros)
 * [Weapons](https://github.com/Bebersohl/hp-redux/wiki/Weapons)
 * [Minions](https://github.com/Bebersohl/hp-redux/wiki/Minions)
+
+### Actions
+#### Permanent
+* `SUMMON`
+* `DRAW`
+* `KILL`
+* `HEAL`
+* `FREEZE`
+* `GIVE` - give target aura
+* `TAKE` - remove target aura
+
+#### Temporary
+* `CHANGE_MANA`
+* `CHANGE_ATTACK`
+* `CHANGE_HEALTH`
+* `STOLEN`
+* `SPELL_DAMAGE_MULTIPLIER`
+* `HEAL_POWER_MULTIPLIER`
+
+### Events
+* `CARD_PLAYED`
+* `CARD_USED`
+* `SPELL_CAST`
+* `TURN_ENDED`
+* `TURN_STARTED`
+* `MINION_DIED`
+* `MINION_PLACED`
+* `MINION_SUMMONED`
+* `AFTER_ADDED`
+* `CHARACTER_HEALED`
+* `CHARACTER_DAMAGED`
+
