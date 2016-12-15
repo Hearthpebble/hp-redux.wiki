@@ -1,10 +1,14 @@
 ## State
 
 ```javascript
-{
-     "name": String,
-     "attack": Integer,
-     "durability": Integer
+"byId":{
+    "weaponId":{
+         "id": weaponId,
+         "cardId": cardId,
+         "attack": Integer,
+         "durability": Integer
+    },
+    ...
 }
 ```
 
