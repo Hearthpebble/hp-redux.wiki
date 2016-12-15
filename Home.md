@@ -7,6 +7,8 @@ Welcome to the hp-redux wiki!
 4. Allow multiple simultaneous games.
 
 ### Reducers
+* [Auras](https://github.com/Bebersohl/hp-redux/wiki/Auras)
+* [Effects](https://github.com/Bebersohl/hp-redux/wiki/Effects)
 * [Game](https://github.com/Bebersohl/hp-redux/wiki/Game)
 * [Players](https://github.com/Bebersohl/hp-redux/wiki/Players)
 * [Deck Cards](https://github.com/Bebersohl/hp-redux/wiki/Deck-Cards)
