@@ -1,12 +1,12 @@
 Welcome to the hp-redux wiki!
 
-### Roadmap
+## Roadmap
 1. Setup redux sever-side to handle all game related state.
 2. Add react client-side application to display state and handle user input.
 3. Add multiplayer with socket.io.
 4. Allow multiple simultaneous games.
 
-### Reducers
+## Reducers
 * [Auras](https://github.com/Bebersohl/hp-redux/wiki/Auras)
 * [Effects](https://github.com/Bebersohl/hp-redux/wiki/Effects)
 * [Game](https://github.com/Bebersohl/hp-redux/wiki/Game)
@@ -16,8 +16,8 @@ Welcome to the hp-redux wiki!
 * [Weapons](https://github.com/Bebersohl/hp-redux/wiki/Weapons)
 * [Minions](https://github.com/Bebersohl/hp-redux/wiki/Minions)
 
-### Actions
-#### Permanent
+## Actions
+### Permanent
 * `SUMMON`
 * `DRAW`
 * `KILL`
@@ -26,7 +26,7 @@ Welcome to the hp-redux wiki!
 * `GIVE` - give target aura
 * `TAKE` - remove target aura
 
-#### Temporary
+### Temporary
 * `CHANGE_MANA`
 * `CHANGE_ATTACK`
 * `CHANGE_HEALTH`
@@ -34,7 +34,7 @@ Welcome to the hp-redux wiki!
 * `SPELL_DAMAGE_MULTIPLIER`
 * `HEAL_POWER_MULTIPLIER`
 
-### Events
+## Events
 * `CARD_PLAYED`
 * `CARD_USED`
 * `SPELL_CAST`
