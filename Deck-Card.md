@@ -13,4 +13,9 @@
 
 This is basically a wrapper to a card so we don't have to mutate the cards themselves.
 
+#### Initial
+```javascript
+"byId":{}
+```
+
 ## Actions
