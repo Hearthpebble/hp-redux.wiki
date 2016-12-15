@@ -12,7 +12,7 @@ Welcome to the hp-redux wiki!
 * [Game](https://github.com/Bebersohl/hp-redux/wiki/Game)
 * [Players](https://github.com/Bebersohl/hp-redux/wiki/Players)
 * [Deck Cards](https://github.com/Bebersohl/hp-redux/wiki/Deck-Cards)
-* [Heros](https://github.com/Bebersohl/hp-redux/wiki/Heros)
+* [Heroes](https://github.com/Bebersohl/hp-redux/wiki/Heroes)
 * [Weapons](https://github.com/Bebersohl/hp-redux/wiki/Weapons)
 * [Minions](https://github.com/Bebersohl/hp-redux/wiki/Minions)
 
