@@ -1,6 +1,6 @@
 ## State
 ```javascript
-"byId":{
+"playersById":{
     "playerId":{
         "id": playerId,
         "hero": heroId,
@@ -45,7 +45,7 @@
 
 #### Initial
 ```javascript
-"byId":{}
+{}
 ```
 
 ## Actions
