@@ -1,9 +1,9 @@
 ## State
 
 ```javascript
-"byId":{
-    "deckId": {
-        "id": deckId
+"deckCardsByIds":{
+    "deckCardId": {
+        "id": deckCardId
         "cardId": cardId,
         "used": Boolean
     },
@@ -16,7 +16,7 @@ This is basically a wrapper to a card so we don't have to mutate the cards thems
 
 #### Initial
 ```javascript
-"byId":{}
+{}
 ```
 
 ## Actions
