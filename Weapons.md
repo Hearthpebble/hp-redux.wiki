@@ -1,7 +1,7 @@
 ## State
 
 ```javascript
-"byId":{
+"weaponsById":{
     "weaponId":{
          "id": weaponId,
          "cardId": cardId,
@@ -13,6 +13,6 @@
 ```
 #### Initial
 ```javascript
-"byId":{}
+{}
 ```
 ## Actions
