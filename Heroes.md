@@ -3,7 +3,7 @@
 "heroesById":{
     "heroId":{
        "id": heroId,
-       "character": "Mage" | "Paladin" | "Druid" | ... ,
+       "playerClass": "Mage" | "Paladin" | "Druid" | ... ,
        "weapon": weaponId,
        "health": Integer,
        "armor": Integer,
@@ -17,7 +17,7 @@
      },
      "heroId":{
         "id": heroId,
-        "character": "Mage" | "Paladin" | "Druid" | ... ,
+        "playerClass": "Mage" | "Paladin" | "Druid" | ... ,
         "weapon": weaponId,
         "health": Integer,
         "armor": Integer,
