@@ -1,6 +1,6 @@
 ## State
 ```javascript
-"byId":{
+"heroesById":{
     "heroId":{
        "id": heroId,
        "character": "Mage" | "Paladin" | "Druid" | ... ,
@@ -38,6 +38,6 @@ If a hero has windfury, then the first time the hero attacks in a turn, `used_wi
 
 #### Initial
 ```javascript
-"byId":{}
+{}
 ```
 ## Actions
