@@ -1,7 +1,7 @@
 ## State
 
 ```javascript
-"byId":{
+"minionsById":{
     "minionId":{
         "id": minionId,
         "name": String,
@@ -50,7 +50,7 @@ Most properties are fairly self explanatory, and `frozenFor`, `windfuryUsed` and
 
 #### Initial
 ```javascript
-"byId":{}
+{}
 ```
 
 ## Actions
