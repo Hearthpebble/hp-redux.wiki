@@ -1,7 +1,7 @@
 ## State
 
 ```javascript
-"secretsByIds":{
+"secretsById":{
     "secretId": {
         "id": secretId,
         "cardId": cardId,
