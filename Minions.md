@@ -42,8 +42,6 @@ Most properties are fairly self explanatory, and `frozenFor`, `windfuryUsed` and
 
 `sequenceId` is an integer that indicates when this minion was created, for the purpose of executing deathrattles.
 
-`position` is a zero based index of where the minion is on the board.
-
 `damage` is used instead of Health because of the interplay between auras and health.
 
 `attack` represents the base attack of the minion, without any buffs.  These buffs are included in `auras`
