@@ -5,7 +5,9 @@
        "id": heroId,
        "playerClass": "Mage" | "Paladin" | "Druid" | ... ,
        "weapon": weaponId,
+       "maxHealth": Integer,
        "health": Integer,
+       "fatigue": Integer,
        "armor": Integer,
        "attack": Integer,
        "immune": Boolean,
@@ -15,20 +17,7 @@
        "effects": [effectId, effectId, ...]
        "auras": [auraId, auraId, ...]
      },
-     "heroId":{
-        "id": heroId,
-        "playerClass": "Mage" | "Paladin" | "Druid" | ... ,
-        "weapon": weaponId,
-        "health": Integer,
-        "armor": Integer,
-        "attack": Integer,
-        "immune": Boolean,
-        "frozenFor": Integer,
-        "usedWindfury": Boolean,
-        "alreadyAttacked": Boolean,
-        "effects": [effectId, effectId, ...]
-        "auras": [auraId, auraId, ...]
-    }
+     ...
 }
 ```
 
