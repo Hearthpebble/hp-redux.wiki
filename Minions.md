@@ -14,7 +14,7 @@
         "exhausted": Boolean,
         "alreadyAttacked": Boolean,
         "windfuryUsed": Boolean,
-        "frozenFor": Integer,
+        "frozen": Boolean,
         "effects": [effectId, effectId, ...]
         "auras": [auraId, auraId, ...]
     },
@@ -29,7 +29,7 @@
         "exhausted": Boolean,
         "alreadyAttacked": Boolean,
         "windfuryUsed": Boolean,
-        "frozenFor": Integer,
+        "frozen": Boolean,
         "effects": [effectId, effectId, ...]
         "auras": [auraId, auraId, ...]
     },
