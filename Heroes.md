@@ -11,7 +11,7 @@
        "armor": Integer,
        "attack": Integer,
        "immune": Boolean,
-       "frozenFor": Integer,
+       "frozen": Boolean,
        "usedWindfury": Boolean,
        "alreadyAttacked": Boolean,
        "effects": [effectId, effectId, ...]
