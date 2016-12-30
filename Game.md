@@ -3,7 +3,6 @@
 {
     "players": [playerId, playerId],
     "activePlayer": Integer,
-    "currentSequenceId": Integer
 }
 ```
 
@@ -17,7 +16,6 @@
 {
     "players": [],
     "activePlayer": 0,
-    "currentSequenceId": 0
 }
 ```
 ## Actions
